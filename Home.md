@@ -5,3 +5,4 @@ C# based SDK for the Bronto SOAP API, created and maintained independently from 
 ## Services
 
 [[Login API|Login API]]
+[[Contacts API|Contacts API]]
